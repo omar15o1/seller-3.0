@@ -35,4 +35,4 @@ The backend API and its setup instructions are not included here. Some settings 
 
 ## License
 
-No license is currently specified. All rights reserved unless the repository owner adds a license.
+ All rights reserved for Yasor labs.
